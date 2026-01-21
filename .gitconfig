@@ -1,0 +1,19 @@
+[user]
+	name = Ali Yuksekkaya
+	email = alisyuksekkaya@gmail.com
+	signingkey = /home/ali/.ssh/id_ed25519.pub
+[push]
+	default = current
+	autoSetupRemote = true
+	useForceIfIncludes = true
+[rerere]
+	enabled = true
+	autoupdate = true
+[fetch]
+	prune = true
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[core]
+	editor = vim
